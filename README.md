@@ -1,3 +1,5 @@
+![Vinicius Veronese - Front-end Developer](./banner.png)
+
 # Olá! Eu sou Vinicius Veronese 👋
 
 ### 💻 Desenvolvedor Front-end em formação
